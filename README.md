@@ -1,17 +1,25 @@
-# Group Website Starter
+# PlatePal — CS651 Project 1
 
-Basic project structure for the group website.
+PlatePal is a student-developed meal companion website built with HTML, Bootstrap, React, and Vite.
 
-## Pages
-- `index.html` — Home
-- `about.html` — About
-- `contact.html` — Contact
-- `app.html` — React App placeholder
-- `login.html` — Sign In placeholder
+## Live Websites
 
-## Shared files
-- `css/style.css`
-- `js/main.js`
+**Project 1 — Original Website**
 
-## Suggested workflow
-Each group member can work on a different page or use a separate Git branch.
+https://matthewchou.github.io/CSUEB-CS651-Project1/
+
+**Project 2 — AI Meal Analysis Application**
+
+https://platepal-frontend-cgbwb6jlea-uw.a.run.app/app.html
+
+## Project 2 Integration
+
+The Project 1 homepage includes a **Launch Project 2** button that opens the production PlatePal application hosted on Google Cloud Run.
+
+Project 2 supports Firebase authentication, Google Photos selection, voice descriptions, Gemini-powered meal analysis, and saved meal history.
+
+## Deployment
+
+Project 1 is deployed through GitHub Pages using a GitHub Actions workflow that builds the Vite application.
+
+Project 2 is deployed to Google Cloud Run.
